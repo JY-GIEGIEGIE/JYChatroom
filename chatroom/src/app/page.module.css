@@ -1,0 +1,42 @@
+/* src/app/page.module.css */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh; /* 占满整个视口高度 */
+  padding: 2rem;
+  background-color: #f5f5f5;
+}
+
+/* 标题样式 */
+.title {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+/* 按钮组布局 */
+.buttonGroup {
+  display: flex;
+  gap: 1.6rem; /* 按钮间距 */
+}
+
+/* 通用按钮样式 */
+.button {
+  padding: 1rem 2rem;
+  background: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  text-decoration: none; /* 移除Link默认下划线 */
+  transition: background 0.3s ease;
+}
+
+/* 按钮悬停效果 */
+.button:hover {
+  background: #005bb5;
+}
